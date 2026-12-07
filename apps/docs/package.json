@@ -12,6 +12,8 @@
   },
   "dependencies": {
     "@forma-ui/core": "workspace:*",
+    "@forma-ui/ai-ui": "workspace:*",
+    "@forma-ui/motion": "workspace:*",
     "@forma-ui/themes": "workspace:*",
     "@forma-ui/tokens": "workspace:*",
     "@forma-ui/a11y-testing": "workspace:*",

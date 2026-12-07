@@ -125,3 +125,4 @@ export function animateWithMotionGuard(
 }
 
 export * from './flip-and-scroll';
+export * from './reference-choreography';

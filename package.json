@@ -41,7 +41,7 @@
     "typecheck": "pnpm -r --if-present typecheck",
     "typecheck:core": "tsc -p packages/core/tsconfig.json --noEmit",
     "verify:exports": "node scripts/verify-exports.mjs",
-    "verify:runtime": "node --experimental-transform-types scripts/verify-core-and-domains.mjs && node --experimental-transform-types scripts/verify-enterprise-and-platform.mjs && node --experimental-transform-types scripts/verify-workbench-ai-and-crdt.mjs",
+    "verify:runtime": "node --experimental-transform-types scripts/verify-core-and-domains.mjs && node --experimental-transform-types scripts/verify-enterprise-and-platform.mjs && node --experimental-transform-types scripts/verify-workbench-ai-and-crdt.mjs && node --experimental-transform-types scripts/verify-reference-experiences.mjs",
     "test:node": "node --test packages/eslint-plugin/src/index.test.mjs packages/cli/src/index.test.mjs",
     "validate:source": "node scripts/check-structure.mjs && node scripts/check-packages.mjs && node scripts/check-workspace-graph.mjs && node scripts/check-architecture.mjs && node scripts/check-docs.mjs && node scripts/check-source-hygiene.mjs && node scripts/verify-benchmark-fixtures.mjs && node scripts/check-archive-manifest.mjs && node scripts/check-source-merge.mjs",
     "generate:architecture": "node scripts/generate-architecture-map.mjs",

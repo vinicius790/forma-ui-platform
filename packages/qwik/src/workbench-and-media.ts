@@ -1,8 +1,12 @@
 import {
   createAudioPlayerController, createDiffViewerController, createDockController,
-  createSpatialCanvasController, createTimelineController, createWizardDialogController,
-  type AudioPlayerOptions, type DiffViewerOptions, type DockOptions,
-  type SpatialCanvasOptions, type TimelineOptions, type WizardDialogOptions,
+  createOtpVerificationFlowController, createPullCordController, createRadialMenuController,
+  createSidebarRailController, createSlidingNavController, createSpatialCanvasController,
+  createSpatialShowroomController, createStatefulUploadController, createTimelineController, createWizardDialogController,
+  type AudioPlayerOptions, type DiffViewerOptions, type DockOptions, type FileLike,
+  type OtpVerificationFlowOptions, type PullCordOptions, type RadialMenuOptions,
+  type SidebarRailOptions, type SlidingNavOptions, type SpatialCanvasOptions,
+  type SpatialShowroomOptions, type StatefulUploadOptions, type TimelineOptions, type WizardDialogOptions,
 } from '@forma-ui/core';
 import { createResumableBinding } from './index';
 
@@ -31,4 +35,39 @@ export function createQwikAudioPlayer(options: AudioPlayerOptions = {}) {
 }
 export function createQwikWizardDialog(options: WizardDialogOptions) {
   return createResumableBinding({ open: false }, () => createWizardDialogController(options));
+}
+export function createQwikRadialMenu(options: RadialMenuOptions) {
+  return createResumableBinding({ open: options.open ?? options.defaultOpen ?? false }, (s) =>
+    createRadialMenuController({ ...options, defaultOpen: s.open, onOpenChange: (o) => { s.open = o; options.onOpenChange?.(o); } }),
+  );
+}
+export function createQwikSidebarRail(options: SidebarRailOptions) {
+  return createResumableBinding({ expanded: options.expanded ?? options.defaultExpanded ?? false }, (s) =>
+    createSidebarRailController({ ...options, defaultExpanded: s.expanded, onExpandedChange: (e) => { s.expanded = e; options.onExpandedChange?.(e); } }),
+  );
+}
+export function createQwikPullCord(options: PullCordOptions = {}) {
+  return createResumableBinding({ stopIndex: options.stopIndex ?? options.defaultStopIndex ?? 0 }, (s) =>
+    createPullCordController({ ...options, defaultStopIndex: s.stopIndex, onStopChange: (st, idx) => { s.stopIndex = idx; options.onStopChange?.(st, idx); } }),
+  );
+}
+export function createQwikOtpVerificationFlow(options: OtpVerificationFlowOptions = {}) {
+  return createResumableBinding({ phase: options.startCollapsed ? 'collapsed' : 'input' }, (s) =>
+    createOtpVerificationFlowController({ ...options, onPhaseChange: (p) => { s.phase = p; options.onPhaseChange?.(p); } }),
+  );
+}
+export function createQwikStatefulUpload<F extends FileLike = FileLike>(options: StatefulUploadOptions<F> = {}) {
+  return createResumableBinding({ stage: 'idle', progress: 0 }, (s) =>
+    createStatefulUploadController<F>({ ...options, onStageChange: (st) => { s.stage = st; options.onStageChange?.(st); }, onProgressChange: (p) => { s.progress = p; options.onProgressChange?.(p); } }),
+  );
+}
+export function createQwikSpatialShowroom(options: SpatialShowroomOptions) {
+  return createResumableBinding({ categoryId: options.defaultCategoryId ?? options.waypoints[0]?.id ?? 'all' }, (s) =>
+    createSpatialShowroomController({ ...options, defaultCategoryId: s.categoryId, onCategoryChange: (wp) => { s.categoryId = wp.id; options.onCategoryChange?.(wp); } }),
+  );
+}
+export function createQwikSlidingNav(options: SlidingNavOptions) {
+  return createResumableBinding({ activeId: options.defaultActiveId ?? options.items[0]?.id ?? '' }, (s) =>
+    createSlidingNavController({ ...options, defaultActiveId: s.activeId, onActiveChange: (item, idx) => { s.activeId = item.id; options.onActiveChange?.(item, idx); } }),
+  );
 }

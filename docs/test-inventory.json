@@ -4,12 +4,12 @@
   "scope": "tracked-source-tests-and-stories-only",
   "note": "Hashes identify the current source snapshots; they are not test results or coverage percentages.",
   "summary": {
-    "files": 58,
-    "tests": 51,
+    "files": 60,
+    "tests": 52,
     "specs": 1,
-    "stories": 6,
-    "totalBytes": 211962,
-    "totalLines": 4228
+    "stories": 7,
+    "totalBytes": 225179,
+    "totalLines": 4573
   },
   "groups": {
     "apps/docs": {
@@ -19,14 +19,15 @@
       ]
     },
     "apps/storybook": {
-      "files": 6,
+      "files": 7,
       "paths": [
         "apps/storybook/src/stories/core.stories.ts",
         "apps/storybook/src/stories/data.stories.ts",
         "apps/storybook/src/stories/enterprise-and-productivity.stories.ts",
         "apps/storybook/src/stories/feedback.stories.ts",
         "apps/storybook/src/stories/forms.stories.ts",
-        "apps/storybook/src/stories/overlays-and-inputs.stories.ts"
+        "apps/storybook/src/stories/overlays-and-inputs.stories.ts",
+        "apps/storybook/src/stories/reference-experiences.stories.ts"
       ]
     },
     "packages/cli": {
@@ -56,7 +57,7 @@
       ]
     },
     "packages/core": {
-      "files": 21,
+      "files": 22,
       "paths": [
         "packages/core/src/__tests__/accordion.test.ts",
         "packages/core/src/__tests__/advanced-controls.test.ts",
@@ -73,6 +74,7 @@
         "packages/core/src/__tests__/positioner-and-modal.test.ts",
         "packages/core/src/__tests__/primitives.test.ts",
         "packages/core/src/__tests__/property-controls.test.ts",
+        "packages/core/src/__tests__/reference-controllers.test.ts",
         "packages/core/src/__tests__/select.test.ts",
         "packages/core/src/__tests__/tabs.test.ts",
         "packages/core/src/__tests__/toast.test.ts",
@@ -237,10 +239,17 @@
       "kind": "story"
     },
     {
+      "path": "apps/storybook/src/stories/reference-experiences.stories.ts",
+      "bytes": 6510,
+      "lines": 170,
+      "sha256": "f997edb954f1c76cab8871cc72e6406c48abdb16a6df25979563b553f5c9d4a5",
+      "kind": "story"
+    },
+    {
       "path": "packages/cli/src/index.test.mjs",
-      "bytes": 7114,
-      "lines": 169,
-      "sha256": "a82ae1675f8344f279c668d0b6a41fc499647fc285ef6a58cc5f28cafef2c862",
+      "bytes": 7586,
+      "lines": 175,
+      "sha256": "43b0cdd167701b1a309c5fee0c655a323eefba8d0aa30ec1c6714d3c5baaabc9",
       "kind": "test"
     },
     {
@@ -381,6 +390,13 @@
       "bytes": 1860,
       "lines": 44,
       "sha256": "951e9e6ea6b2728bc55a5ce6cca6266c0d0ec71394c133c1c7a8be9a24ea81e8",
+      "kind": "test"
+    },
+    {
+      "path": "packages/core/src/__tests__/reference-controllers.test.ts",
+      "bytes": 6235,
+      "lines": 169,
+      "sha256": "01f3fcfcdd443bbedc69c4e09e7a7f8fc49718ad8d6632e5d7d0a15dbb26f688",
       "kind": "test"
     },
     {

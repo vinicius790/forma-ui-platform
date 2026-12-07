@@ -13,6 +13,12 @@
       "@forma-ui/core/*": [
         "../../packages/core/src/*"
       ],
+      "@forma-ui/ai-ui": [
+        "../../packages/ai-ui/src/index.ts"
+      ],
+      "@forma-ui/motion": [
+        "../../packages/motion/src/index.ts"
+      ],
       "@forma-ui/themes": [
         "../../packages/themes/src/index.ts"
       ],

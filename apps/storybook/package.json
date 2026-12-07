@@ -12,6 +12,9 @@
   },
   "dependencies": {
     "@forma-ui/core": "workspace:*",
+    "@forma-ui/ai-ui": "workspace:*",
+    "@forma-ui/motion": "workspace:*",
+    "@forma-ui/themes": "workspace:*",
     "lit": "^3.3.1",
     "@forma-ui/commands": "workspace:*",
     "@forma-ui/data-grid": "workspace:*"

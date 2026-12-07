@@ -1,9 +1,13 @@
 import { writable } from 'svelte/store';
 import {
   createAudioPlayerController, createCodeGutterController, createDiffViewerController, createDockController,
-  createMentionController, createSpatialCanvasController, createTimelineController, createWizardDialogController,
+  createMentionController, createOtpVerificationFlowController, createPullCordController, createRadialMenuController,
+  createSidebarRailController, createSlidingNavController, createSpatialCanvasController, createSpatialShowroomController,
+  createStatefulUploadController, createTimelineController, createWizardDialogController,
   type AudioPlayerOptions, type CodeGutterOptions, type DiffViewerOptions, type DockOptions,
-  type MentionOptions, type SpatialCanvasOptions, type TimelineOptions, type WizardDialogOptions,
+  type FileLike, type MentionOptions, type OtpVerificationFlowOptions, type PullCordOptions,
+  type RadialMenuOptions, type SidebarRailOptions, type SlidingNavOptions, type SpatialCanvasOptions,
+  type SpatialShowroomOptions, type StatefulUploadOptions, type TimelineOptions, type WizardDialogOptions,
 } from '@forma-ui/core';
 
 export function createDockStore(options: DockOptions) {
@@ -40,5 +44,36 @@ export function createCodeGutterStore(options: CodeGutterOptions) {
 }
 export function createWizardDialogStore(options: WizardDialogOptions) {
   const controller = createWizardDialogController(options);
+  return { controller, destroy: () => controller.destroy() };
+}
+export function createRadialMenuStore(options: RadialMenuOptions) {
+  const open = writable(options.open ?? options.defaultOpen ?? false);
+  const controller = createRadialMenuController({ ...options, onOpenChange: (o) => { open.set(o); options.onOpenChange?.(o); } });
+  return { open, controller, destroy: () => controller.destroy() };
+}
+export function createSidebarRailStore(options: SidebarRailOptions) {
+  const expanded = writable(options.expanded ?? options.defaultExpanded ?? false);
+  const controller = createSidebarRailController({ ...options, onExpandedChange: (e) => { expanded.set(e); options.onExpandedChange?.(e); } });
+  return { expanded, controller, destroy: () => controller.destroy() };
+}
+export function createPullCordStore(options: PullCordOptions = {}) {
+  const controller = createPullCordController(options);
+  const isLit = writable(controller.isLit);
+  return { isLit, controller, destroy: () => controller.destroy() };
+}
+export function createOtpVerificationFlowStore(options: OtpVerificationFlowOptions = {}) {
+  const controller = createOtpVerificationFlowController(options);
+  return { controller, destroy: () => controller.destroy() };
+}
+export function createStatefulUploadStore<F extends FileLike = FileLike>(options: StatefulUploadOptions<F> = {}) {
+  const controller = createStatefulUploadController<F>(options);
+  return { controller, destroy: () => controller.destroy() };
+}
+export function createSpatialShowroomStore(options: SpatialShowroomOptions) {
+  const controller = createSpatialShowroomController(options);
+  return { controller, destroy: () => controller.destroy() };
+}
+export function createSlidingNavStore(options: SlidingNavOptions) {
+  const controller = createSlidingNavController(options);
   return { controller, destroy: () => controller.destroy() };
 }

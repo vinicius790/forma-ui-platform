@@ -27,6 +27,7 @@ This matrix reports concrete public exports in each adapter source. “Controlle
 | PinInput / RatingGroup / Avatar / Toolbar | Yes | Dedicated hooks | Dedicated composables | Dedicated stores | Dedicated hooks | Dedicated signals | Subscription bridge | Signal bridge |
 | TextField / Meter / FormField / Progress / Breadcrumb / Separator | Yes | Consumer binds core props | Consumer binds core props | Consumer binds core props | Consumer binds core props | Consumer binds core props | Consumer binds core props | Consumer binds core props |
 | External store | Store contracts | `useFormaStore` | `useFormaStore` | `fromFormaStore` | `useFormaStore` | `fromFormaStore` | `FormaControllerBridge` | `fromFormaStore` |
+| Reference Experiences (`RadialMenu`, `SidebarRail`, `PullCord`, `OtpVerificationFlow`, `StatefulUpload`, `SpatialShowroom`, `SlidingNav`) | Yes | `use*` hooks | `use*` composables | `create*Store` | `use*` hooks | `create*` signals | `createLit*` bridges | `inject*` signals (+ `@forma-ui/qwik` `createQwik*`) |
 
 ## Status by framework
 

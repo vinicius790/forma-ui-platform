@@ -116,16 +116,17 @@ test('list includes qwik and init scaffolds a Qwik starter', async () => {
   });
 });
 
-test('catalog includes all 10 v50 controllers (64 total) and scaffolds v50 components', async () => {
+test('catalog includes all v50 and reference controllers (71 total) and scaffolds components', async () => {
   const result = invoke(['catalog']);
   assert.equal(result.status, 0, result.stderr);
   const items = result.stdout.trim().split(/\r?\n/u).filter(Boolean);
-  assert.equal(items.length, 64);
-  const v50Controllers = [
+  assert.equal(items.length, 71);
+  const expectedControllers = [
     'bottom-sheet', 'command-bar', 'feed', 'kanban', 'menubar',
     'notification-center', 'otp-input', 'qrcode', 'signature-pad', 'tree-grid',
+    'radial-menu', 'sidebar-rail', 'pull-cord', 'otp-verification', 'upload-morph', 'spatial-showroom', 'nav-indicator',
   ];
-  for (const name of v50Controllers) {
+  for (const name of expectedControllers) {
     assert.ok(items.includes(name), `Expected catalog to include ${name}`);
   }
 
@@ -134,6 +135,11 @@ test('catalog includes all 10 v50 controllers (64 total) and scaffolds v50 compo
     assert.equal(scaffolded.status, 0, scaffolded.stderr);
     const content = await readFile(join(cwd, 'src', 'components', 'qrcode.ts'), 'utf8');
     assert.match(content, /createQrCodeController/u);
+
+    const otpFlow = invoke(['add', 'component', 'otp-verification', '--framework', 'react', '--cwd', cwd]);
+    assert.equal(otpFlow.status, 0, otpFlow.stderr);
+    const otpContent = await readFile(join(cwd, 'src', 'components', 'otp-verification.ts'), 'utf8');
+    assert.match(otpContent, /createOtpVerificationFlowController/u);
   });
 });
 

@@ -1,9 +1,13 @@
 import { createSignal, onCleanup } from 'solid-js';
 import {
   createAudioPlayerController, createCodeGutterController, createDiffViewerController, createDockController,
-  createMentionController, createSpatialCanvasController, createTimelineController, createWizardDialogController,
+  createMentionController, createOtpVerificationFlowController, createPullCordController, createRadialMenuController,
+  createSidebarRailController, createSlidingNavController, createSpatialCanvasController, createSpatialShowroomController,
+  createStatefulUploadController, createTimelineController, createWizardDialogController,
   type AudioPlayerOptions, type CodeGutterOptions, type DiffViewerOptions, type DockOptions,
-  type MentionOptions, type SpatialCanvasOptions, type TimelineOptions, type WizardDialogOptions,
+  type FileLike, type MentionOptions, type OtpVerificationFlowOptions, type PullCordOptions,
+  type RadialMenuOptions, type SidebarRailOptions, type SlidingNavOptions, type SpatialCanvasOptions,
+  type SpatialShowroomOptions, type StatefulUploadOptions, type TimelineOptions, type WizardDialogOptions,
 } from '@forma-ui/core';
 
 export function createDock(options: DockOptions) {
@@ -47,6 +51,43 @@ export function createCodeGutter(options: CodeGutterOptions) {
 }
 export function createWizardDialog(options: WizardDialogOptions) {
   const controller = createWizardDialogController(options);
+  onCleanup(() => controller.destroy());
+  return { controller };
+}
+export function createRadialMenu(options: RadialMenuOptions) {
+  const [open, setOpen] = createSignal(options.open ?? options.defaultOpen ?? false);
+  const controller = createRadialMenuController({ ...options, onOpenChange: (o) => { setOpen(o); options.onOpenChange?.(o); } });
+  onCleanup(() => controller.destroy());
+  return { open, controller };
+}
+export function createSidebarRail(options: SidebarRailOptions) {
+  const [expanded, setExpanded] = createSignal(options.expanded ?? options.defaultExpanded ?? false);
+  const controller = createSidebarRailController({ ...options, onExpandedChange: (e) => { setExpanded(e); options.onExpandedChange?.(e); } });
+  onCleanup(() => controller.destroy());
+  return { expanded, controller };
+}
+export function createPullCord(options: PullCordOptions = {}) {
+  const controller = createPullCordController(options);
+  onCleanup(() => controller.destroy());
+  return { controller };
+}
+export function createOtpVerificationFlow(options: OtpVerificationFlowOptions = {}) {
+  const controller = createOtpVerificationFlowController(options);
+  onCleanup(() => controller.destroy());
+  return { controller };
+}
+export function createStatefulUpload<F extends FileLike = FileLike>(options: StatefulUploadOptions<F> = {}) {
+  const controller = createStatefulUploadController<F>(options);
+  onCleanup(() => controller.destroy());
+  return { controller };
+}
+export function createSpatialShowroom(options: SpatialShowroomOptions) {
+  const controller = createSpatialShowroomController(options);
+  onCleanup(() => controller.destroy());
+  return { controller };
+}
+export function createSlidingNav(options: SlidingNavOptions) {
+  const controller = createSlidingNavController(options);
   onCleanup(() => controller.destroy());
   return { controller };
 }

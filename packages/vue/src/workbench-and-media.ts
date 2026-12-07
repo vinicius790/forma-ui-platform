@@ -1,9 +1,13 @@
 import { onBeforeUnmount, ref } from 'vue';
 import {
   createAudioPlayerController, createCodeGutterController, createDiffViewerController, createDockController,
-  createMentionController, createSpatialCanvasController, createTimelineController, createWizardDialogController,
+  createMentionController, createOtpVerificationFlowController, createPullCordController, createRadialMenuController,
+  createSidebarRailController, createSlidingNavController, createSpatialCanvasController, createSpatialShowroomController,
+  createStatefulUploadController, createTimelineController, createWizardDialogController,
   type AudioPlayerOptions, type CodeGutterOptions, type DiffViewerOptions, type DockOptions,
-  type MentionOptions, type SpatialCanvasOptions, type TimelineOptions, type WizardDialogOptions,
+  type FileLike, type MentionOptions, type OtpVerificationFlowOptions, type PullCordOptions,
+  type RadialMenuOptions, type SidebarRailOptions, type SlidingNavOptions, type SpatialCanvasOptions,
+  type SpatialShowroomOptions, type StatefulUploadOptions, type TimelineOptions, type WizardDialogOptions,
 } from '@forma-ui/core';
 
 export function useDock(options: DockOptions) {
@@ -49,4 +53,45 @@ export function useWizardDialog(options: WizardDialogOptions) {
   const controller = createWizardDialogController(options);
   onBeforeUnmount(() => controller.destroy());
   return { controller };
+}
+export function useRadialMenu(options: RadialMenuOptions) {
+  const open = ref(options.open ?? options.defaultOpen ?? false);
+  const controller = createRadialMenuController({ ...options, onOpenChange: (o) => { open.value = o; options.onOpenChange?.(o); } });
+  onBeforeUnmount(() => controller.destroy());
+  return { open, controller };
+}
+export function useSidebarRail(options: SidebarRailOptions) {
+  const expanded = ref(options.expanded ?? options.defaultExpanded ?? false);
+  const controller = createSidebarRailController({ ...options, onExpandedChange: (e) => { expanded.value = e; options.onExpandedChange?.(e); } });
+  onBeforeUnmount(() => controller.destroy());
+  return { expanded, controller };
+}
+export function usePullCord(options: PullCordOptions = {}) {
+  const controller = createPullCordController(options);
+  const isLit = ref(controller.isLit);
+  onBeforeUnmount(() => controller.destroy());
+  return { isLit, controller };
+}
+export function useOtpVerificationFlow(options: OtpVerificationFlowOptions = {}) {
+  const controller = createOtpVerificationFlowController(options);
+  const phase = ref(controller.phase);
+  onBeforeUnmount(() => controller.destroy());
+  return { phase, controller };
+}
+export function useStatefulUpload<F extends FileLike = FileLike>(options: StatefulUploadOptions<F> = {}) {
+  const controller = createStatefulUploadController<F>(options);
+  const stage = ref(controller.stage);
+  onBeforeUnmount(() => controller.destroy());
+  return { stage, controller };
+}
+export function useSpatialShowroom(options: SpatialShowroomOptions) {
+  const controller = createSpatialShowroomController(options);
+  onBeforeUnmount(() => controller.destroy());
+  return { controller };
+}
+export function useSlidingNav(options: SlidingNavOptions) {
+  const controller = createSlidingNavController(options);
+  const activeId = ref(controller.activeId);
+  onBeforeUnmount(() => controller.destroy());
+  return { activeId, controller };
 }

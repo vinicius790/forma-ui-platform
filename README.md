@@ -45,7 +45,13 @@ Consumer markup, styles, themes and application behavior
 | `@forma-ui/solid` | Signal-oriented bindings | SolidJS 1.x |
 | `@forma-ui/lit` | Lit lifecycle bridge and composed events | Lit 3+ / Web Components |
 | `@forma-ui/angular` | Signals and lifecycle ownership | Angular 17+ |
-| `@forma-ui/tokens` | Semantic and primitive tokens, contrast helpers, DTCG export | Framework-agnostic |
+| `@forma-ui/qwik` | Resumable lazy controller bindings and signal sync | Qwik |
+| `@forma-ui/ai-ui` | Streaming LLM messages, tool approvals, citations and persistent AI orb companion | Framework-neutral |
+| `@forma-ui/crdt` | Zero-dependency LWW registers/maps and multiplayer presence with TTL | Framework-neutral |
+| `@forma-ui/charts` | Keyboard chart navigation, sparkline geometry and pitch sonification | Framework-neutral |
+| `@forma-ui/i18n` | RTL direction detection, ICU plural formatting and locale catalogs | Framework-neutral / Intl |
+| `@forma-ui/devtools` | Opt-in TelemetryBus controller inspector and DOM ARIA health auditor | DOM / DevTools |
+| `@forma-ui/tokens` | Semantic, primitive and material tokens, OKLCH/APCA helpers, DTCG export | Framework-agnostic |
 | `@forma-ui/themes` | Optional light, dark and high-contrast theme application | CSS Custom Properties |
 | `@forma-ui/tailwind` | Optional Tailwind token bridge | Tailwind CSS v3 JS token mapping / v4 `@theme` layer |
 | `@forma-ui/unocss` | Semantic color-token preset | UnoCSS |
@@ -82,6 +88,13 @@ All framework-specific packages are optional. Installing `@forma-ui/core` does n
 - Slider (single and multi-thumb value model)
 - Pagination
 - Toast store with pausable timers
+- RadialMenu (polar orbital action menu with trigger selection morphing)
+- SidebarRail (collapsible pill, curved-concave & dual-rail spatial navigation with `⌘B` and storage quota)
+- PullCord (multi-stop physical cord switch & directional light surface controller)
+- OtpVerificationFlow (multi-stage auto-verify, demo toolbar & 5×7 LED dot-matrix glyph engine)
+- StatefulUpload (6-stage morphing drag-and-drop progress pill)
+- SpatialShowroom (3D category camera waypoints & `Dust` particle / `Fold` cylindrical carousel modes)
+- SlidingNav (sliding pill, expanding active label, floating notch dock & editorial `01 / 04` numbered menu)
 
 ### Semantic helpers
 

@@ -1,12 +1,13 @@
 FORMA UI — MAPA COMPLETO DE ARQUITETURA
 Gerado por scripts/generate-architecture-map.mjs
-Raiz: H:\Meu Drive\Repositórios pro meu GitHub\17-01-design-system
+Raiz: H:\Meu Drive\Repositórios pro meu GitHub\Projeto\forma-ui-platform
 Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e artefatos temporários.
 
 [DIR]  .changeset/
   [FILE] .changeset/centennial-platform.md (1,099 bytes)
   [FILE] .changeset/config.json (271 bytes)
   [FILE] .changeset/expanded-platform.md (651 bytes)
+  [FILE] .changeset/reference-experiences.md (657 bytes)
   [FILE] .changeset/stability-fixes.md (945 bytes)
 [DIR]  .github/
   [DIR]  .github/ISSUE_TEMPLATE/
@@ -21,16 +22,17 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
   [DIR]  apps/docs/
     [DIR]  apps/docs/src/
       [FILE] apps/docs/src/docs.test.ts (1,859 bytes)
-      [FILE] apps/docs/src/keyboard-matrix.ts (8,913 bytes)
-      [FILE] apps/docs/src/main.ts (24,451 bytes)
+      [FILE] apps/docs/src/keyboard-matrix.ts (10,421 bytes)
+      [FILE] apps/docs/src/main.ts (24,933 bytes)
+      [FILE] apps/docs/src/reference-showcase.ts (24,092 bytes)
       [FILE] apps/docs/src/token-visualizer.ts (885 bytes)
     [FILE] apps/docs/index.html (3,589 bytes)
-    [FILE] apps/docs/package.json (563 bytes)
-    [FILE] apps/docs/tsconfig.json (643 bytes)
-    [FILE] apps/docs/vite.config.ts (704 bytes)
+    [FILE] apps/docs/package.json (640 bytes)
+    [FILE] apps/docs/tsconfig.json (805 bytes)
+    [FILE] apps/docs/vite.config.ts (844 bytes)
   [DIR]  apps/storybook/
     [DIR]  apps/storybook/.storybook/
-      [FILE] apps/storybook/.storybook/main.ts (766 bytes)
+      [FILE] apps/storybook/.storybook/main.ts (989 bytes)
       [FILE] apps/storybook/.storybook/preview.ts (974 bytes)
     [DIR]  apps/storybook/src/
       [DIR]  apps/storybook/src/stories/
@@ -40,10 +42,11 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] apps/storybook/src/stories/feedback.stories.ts (3,200 bytes)
         [FILE] apps/storybook/src/stories/forms.stories.ts (6,711 bytes)
         [FILE] apps/storybook/src/stories/overlays-and-inputs.stories.ts (4,160 bytes)
+        [FILE] apps/storybook/src/stories/reference-experiences.stories.ts (6,510 bytes)
         [FILE] apps/storybook/src/stories/showcase.css (1,383 bytes)
-    [FILE] apps/storybook/package.json (755 bytes)
+    [FILE] apps/storybook/package.json (871 bytes)
     [FILE] apps/storybook/README.md (816 bytes)
-    [FILE] apps/storybook/tsconfig.json (596 bytes)
+    [FILE] apps/storybook/tsconfig.json (840 bytes)
   [FILE] apps/README.md (566 bytes)
 [DIR]  archive-imports/
   [DIR]  archive-imports/17-01-design-system/
@@ -208,13 +211,13 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [FILE] docs/decisions/0003-native-html-first.md (634 bytes)
     [FILE] docs/decisions/0004-quality-pyramid.md (680 bytes)
   [FILE] docs/accessibility-wcag.md (2,189 bytes)
-  [FILE] docs/adapter-coverage.md (9,278 bytes)
+  [FILE] docs/adapter-coverage.md (9,592 bytes)
   [FILE] docs/architecture.md (3,096 bytes)
   [FILE] docs/archive-layout.md (2,832 bytes)
   [FILE] docs/benchmark-fixtures.md (1,971 bytes)
   [FILE] docs/benchmark-results-node22-linux.json (961 bytes)
-  [FILE] docs/component-catalog.md (8,069 bytes)
-  [FILE] docs/dependency-inventory.json (39,066 bytes)
+  [FILE] docs/component-catalog.md (9,696 bytes)
+  [FILE] docs/dependency-inventory.json (41,390 bytes)
   [FILE] docs/dependency-policy.md (2,887 bytes)
   [FILE] docs/design-tokens.md (2,293 bytes)
   [FILE] docs/ecosystem-and-integrations.md (3,794 bytes)
@@ -306,7 +309,8 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [FILE] packages/a11y-testing/tsconfig.json (293 bytes)
   [DIR]  packages/ai-ui/
     [DIR]  packages/ai-ui/src/
-      [FILE] packages/ai-ui/src/index.ts (6,587 bytes)
+      [FILE] packages/ai-ui/src/index.ts (6,621 bytes)
+      [FILE] packages/ai-ui/src/orb-companion.ts (4,604 bytes)
     [FILE] packages/ai-ui/package.json (1,099 bytes)
     [FILE] packages/ai-ui/README.md (481 bytes)
     [FILE] packages/ai-ui/rollup.config.mjs (417 bytes)
@@ -315,7 +319,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [DIR]  packages/angular/src/
       [FILE] packages/angular/src/enterprise-and-boards.ts (8,879 bytes)
       [FILE] packages/angular/src/index.ts (9,174 bytes)
-      [FILE] packages/angular/src/workbench-and-media.ts (3,236 bytes)
+      [FILE] packages/angular/src/workbench-and-media.ts (5,638 bytes)
     [FILE] packages/angular/package.json (1,194 bytes)
     [FILE] packages/angular/README.md (439 bytes)
     [FILE] packages/angular/rollup.config.mjs (425 bytes)
@@ -331,8 +335,8 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [DIR]  packages/cli/scripts/
       [FILE] packages/cli/scripts/build.mjs (145 bytes)
     [DIR]  packages/cli/src/
-      [FILE] packages/cli/src/index.mjs (10,354 bytes)
-      [FILE] packages/cli/src/index.test.mjs (7,114 bytes)
+      [FILE] packages/cli/src/index.mjs (10,587 bytes)
+      [FILE] packages/cli/src/index.test.mjs (7,586 bytes)
     [FILE] packages/cli/package.json (720 bytes)
     [FILE] packages/cli/README.md (1,241 bytes)
   [DIR]  packages/codemods/
@@ -387,6 +391,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] packages/core/src/__tests__/positioner-and-modal.test.ts (2,527 bytes)
         [FILE] packages/core/src/__tests__/primitives.test.ts (6,800 bytes)
         [FILE] packages/core/src/__tests__/property-controls.test.ts (1,860 bytes)
+        [FILE] packages/core/src/__tests__/reference-controllers.test.ts (6,235 bytes)
         [FILE] packages/core/src/__tests__/select.test.ts (2,825 bytes)
         [FILE] packages/core/src/__tests__/tabs.test.ts (1,844 bytes)
         [FILE] packages/core/src/__tests__/toast.test.ts (1,631 bytes)
@@ -429,15 +434,19 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] packages/core/src/components/menu.ts (8,678 bytes)
         [FILE] packages/core/src/components/menubar.ts (4,627 bytes)
         [FILE] packages/core/src/components/meter.ts (730 bytes)
+        [FILE] packages/core/src/components/nav-indicator.ts (6,565 bytes)
         [FILE] packages/core/src/components/notification-center.ts (3,758 bytes)
         [FILE] packages/core/src/components/number-field.ts (4,413 bytes)
         [FILE] packages/core/src/components/onboarding-checklist.ts (1,223 bytes)
         [FILE] packages/core/src/components/otp-input.ts (5,148 bytes)
+        [FILE] packages/core/src/components/otp-verification.ts (9,928 bytes)
         [FILE] packages/core/src/components/pagination.ts (3,097 bytes)
         [FILE] packages/core/src/components/pin-input.ts (6,089 bytes)
         [FILE] packages/core/src/components/popover.ts (3,254 bytes)
         [FILE] packages/core/src/components/progress.ts (725 bytes)
+        [FILE] packages/core/src/components/pull-cord.ts (5,269 bytes)
         [FILE] packages/core/src/components/qrcode.ts (3,165 bytes)
+        [FILE] packages/core/src/components/radial-menu.ts (7,750 bytes)
         [FILE] packages/core/src/components/radio-group.ts (3,795 bytes)
         [FILE] packages/core/src/components/rating-group.ts (2,798 bytes)
         [FILE] packages/core/src/components/rich-listbox.ts (3,486 bytes)
@@ -447,8 +456,10 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] packages/core/src/components/segment-group.ts (3,773 bytes)
         [FILE] packages/core/src/components/select.ts (9,798 bytes)
         [FILE] packages/core/src/components/separator.ts (369 bytes)
+        [FILE] packages/core/src/components/sidebar-rail.ts (9,856 bytes)
         [FILE] packages/core/src/components/signature-pad.ts (3,787 bytes)
         [FILE] packages/core/src/components/slider.ts (5,471 bytes)
+        [FILE] packages/core/src/components/spatial-showroom.ts (6,896 bytes)
         [FILE] packages/core/src/components/split-button.ts (1,822 bytes)
         [FILE] packages/core/src/components/splitter.ts (4,133 bytes)
         [FILE] packages/core/src/components/spotlight.ts (2,658 bytes)
@@ -467,6 +478,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] packages/core/src/components/tree-grid.ts (5,323 bytes)
         [FILE] packages/core/src/components/tree-table.ts (1,970 bytes)
         [FILE] packages/core/src/components/tree-view.ts (8,508 bytes)
+        [FILE] packages/core/src/components/upload-morph.ts (5,495 bytes)
         [FILE] packages/core/src/components/wizard-dialog.ts (2,413 bytes)
       [DIR]  packages/core/src/primitives/
         [FILE] packages/core/src/primitives/aria-hide-outside.ts (4,122 bytes)
@@ -503,7 +515,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
         [FILE] packages/core/src/primitives/undo-redo.ts (1,424 bytes)
         [FILE] packages/core/src/primitives/viewport.ts (1,162 bytes)
         [FILE] packages/core/src/primitives/web-share.ts (999 bytes)
-      [FILE] packages/core/src/index.ts (3,043 bytes)
+      [FILE] packages/core/src/index.ts (3,349 bytes)
     [FILE] packages/core/package.json (1,680 bytes)
     [FILE] packages/core/README.md (4,578 bytes)
     [FILE] packages/core/rollup.config.mjs (911 bytes)
@@ -589,7 +601,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [DIR]  packages/lit/src/
       [FILE] packages/lit/src/enterprise-and-boards.ts (4,997 bytes)
       [FILE] packages/lit/src/index.ts (3,090 bytes)
-      [FILE] packages/lit/src/workbench-and-media.ts (2,464 bytes)
+      [FILE] packages/lit/src/workbench-and-media.ts (4,777 bytes)
     [FILE] packages/lit/package.json (1,157 bytes)
     [FILE] packages/lit/README.md (476 bytes)
     [FILE] packages/lit/rollup.config.mjs (415 bytes)
@@ -599,7 +611,8 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [DIR]  packages/motion/src/__tests__/
         [FILE] packages/motion/src/__tests__/motion.test.ts (1,330 bytes)
       [FILE] packages/motion/src/flip-and-scroll.ts (4,205 bytes)
-      [FILE] packages/motion/src/index.ts (6,136 bytes)
+      [FILE] packages/motion/src/index.ts (6,178 bytes)
+      [FILE] packages/motion/src/reference-choreography.ts (6,258 bytes)
     [FILE] packages/motion/package.json (1,094 bytes)
     [FILE] packages/motion/README.md (323 bytes)
     [FILE] packages/motion/rollup.config.mjs (492 bytes)
@@ -622,7 +635,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/preact/src/index.ts (10,902 bytes)
       [FILE] packages/preact/src/inputs-and-navigation.ts (4,564 bytes)
       [FILE] packages/preact/src/overlays-and-layout.ts (2,273 bytes)
-      [FILE] packages/preact/src/workbench-and-media.ts (2,531 bytes)
+      [FILE] packages/preact/src/workbench-and-media.ts (4,820 bytes)
     [FILE] packages/preact/package.json (1,311 bytes)
     [FILE] packages/preact/README.md (327 bytes)
     [FILE] packages/preact/rollup.config.mjs (514 bytes)
@@ -630,7 +643,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
   [DIR]  packages/qwik/
     [DIR]  packages/qwik/src/
       [FILE] packages/qwik/src/index.ts (4,427 bytes)
-      [FILE] packages/qwik/src/workbench-and-media.ts (2,086 bytes)
+      [FILE] packages/qwik/src/workbench-and-media.ts (4,933 bytes)
     [FILE] packages/qwik/package.json (1,146 bytes)
     [FILE] packages/qwik/README.md (472 bytes)
     [FILE] packages/qwik/rollup.config.mjs (450 bytes)
@@ -643,7 +656,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/react/src/index.ts (40,123 bytes)
       [FILE] packages/react/src/inputs-and-navigation.ts (8,581 bytes)
       [FILE] packages/react/src/overlays-and-layout.ts (4,534 bytes)
-      [FILE] packages/react/src/workbench-and-media.ts (3,630 bytes)
+      [FILE] packages/react/src/workbench-and-media.ts (7,285 bytes)
     [FILE] packages/react/package.json (1,397 bytes)
     [FILE] packages/react/README.md (4,890 bytes)
     [FILE] packages/react/rollup.config.mjs (508 bytes)
@@ -656,7 +669,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/solid/src/index.ts (24,892 bytes)
       [FILE] packages/solid/src/inputs-and-navigation.ts (5,216 bytes)
       [FILE] packages/solid/src/overlays-and-layout.ts (2,824 bytes)
-      [FILE] packages/solid/src/workbench-and-media.ts (2,918 bytes)
+      [FILE] packages/solid/src/workbench-and-media.ts (5,125 bytes)
     [FILE] packages/solid/package.json (1,247 bytes)
     [FILE] packages/solid/README.md (1,190 bytes)
     [FILE] packages/solid/rollup.config.mjs (420 bytes)
@@ -679,7 +692,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/svelte/src/index.ts (35,766 bytes)
       [FILE] packages/svelte/src/inputs-and-navigation.ts (4,809 bytes)
       [FILE] packages/svelte/src/overlays-and-layout.ts (3,859 bytes)
-      [FILE] packages/svelte/src/workbench-and-media.ts (2,841 bytes)
+      [FILE] packages/svelte/src/workbench-and-media.ts (5,074 bytes)
     [FILE] packages/svelte/package.json (1,227 bytes)
     [FILE] packages/svelte/README.md (4,235 bytes)
     [FILE] packages/svelte/rollup.config.mjs (488 bytes)
@@ -688,7 +701,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [DIR]  packages/tailwind/scripts/
       [FILE] packages/tailwind/scripts/build.mjs (143 bytes)
     [DIR]  packages/tailwind/src/
-      [FILE] packages/tailwind/src/index.ts (3,040 bytes)
+      [FILE] packages/tailwind/src/index.ts (3,385 bytes)
     [FILE] packages/tailwind/package.json (1,269 bytes)
     [FILE] packages/tailwind/README.md (952 bytes)
     [FILE] packages/tailwind/rollup.config.mjs (388 bytes)
@@ -707,7 +720,8 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [DIR]  packages/themes/scripts/
       [FILE] packages/themes/scripts/emit-css.mjs (320 bytes)
     [DIR]  packages/themes/src/
-      [FILE] packages/themes/src/index.ts (5,033 bytes)
+      [FILE] packages/themes/src/index.ts (5,342 bytes)
+      [FILE] packages/themes/src/reference-presets.ts (6,994 bytes)
       [FILE] packages/themes/src/theme-builder.ts (6,829 bytes)
       [FILE] packages/themes/src/themes.test.ts (1,340 bytes)
     [FILE] packages/themes/package.json (1,140 bytes)
@@ -727,8 +741,9 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/tokens/src/dtcg.test.ts (1,081 bytes)
       [FILE] packages/tokens/src/dtcg.ts (5,470 bytes)
       [FILE] packages/tokens/src/elevation.ts (545 bytes)
-      [FILE] packages/tokens/src/index.ts (306 bytes)
+      [FILE] packages/tokens/src/index.ts (335 bytes)
       [FILE] packages/tokens/src/logical-css.ts (667 bytes)
+      [FILE] packages/tokens/src/materials.ts (983 bytes)
       [FILE] packages/tokens/src/modern.ts (1,583 bytes)
       [FILE] packages/tokens/src/spacing.ts (343 bytes)
       [FILE] packages/tokens/src/tokens.test.ts (1,867 bytes)
@@ -739,7 +754,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
     [FILE] packages/tokens/tsconfig.json (293 bytes)
   [DIR]  packages/unocss/
     [DIR]  packages/unocss/src/
-      [FILE] packages/unocss/src/index.ts (1,987 bytes)
+      [FILE] packages/unocss/src/index.ts (2,346 bytes)
     [FILE] packages/unocss/package.json (1,144 bytes)
     [FILE] packages/unocss/README.md (232 bytes)
     [FILE] packages/unocss/rollup.config.mjs (398 bytes)
@@ -764,7 +779,7 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
       [FILE] packages/vue/src/index.ts (33,624 bytes)
       [FILE] packages/vue/src/inputs-and-navigation.ts (5,090 bytes)
       [FILE] packages/vue/src/overlays-and-layout.ts (3,842 bytes)
-      [FILE] packages/vue/src/workbench-and-media.ts (2,686 bytes)
+      [FILE] packages/vue/src/workbench-and-media.ts (5,071 bytes)
     [FILE] packages/vue/package.json (1,221 bytes)
     [FILE] packages/vue/README.md (2,725 bytes)
     [FILE] packages/vue/rollup.config.mjs (472 bytes)
@@ -800,14 +815,16 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
   [FILE] scripts/verify-core-and-domains.mjs (12,650 bytes)
   [FILE] scripts/verify-enterprise-and-platform.mjs (10,498 bytes)
   [FILE] scripts/verify-exports.mjs (3,611 bytes)
+  [FILE] scripts/verify-reference-experiences.mjs (10,273 bytes)
   [FILE] scripts/verify-workbench-ai-and-crdt.mjs (10,378 bytes)
 [FILE] .editorconfig (154 bytes)
+[FILE] .gitattributes (66 bytes)
 [FILE] .gitignore (202 bytes)
 [FILE] .npmrc (71 bytes)
 [FILE] .nvmrc (8 bytes)
 [FILE] .prettierrc (106 bytes)
 [FILE] AGENTS.md (812 bytes)
-[FILE] CHANGELOG.md (11,314 bytes)
+[FILE] CHANGELOG.md (13,015 bytes)
 [FILE] CLAUDE.md (177 bytes)
 [FILE] CODE_OF_CONDUCT.md (1,060 bytes)
 [FILE] CONTRIBUTING.md (2,242 bytes)
@@ -816,10 +833,10 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
 [FILE] GOVERNANCE.md (962 bytes)
 [FILE] knip.json (1,025 bytes)
 [FILE] LICENSE (1,065 bytes)
-[FILE] package.json (4,798 bytes)
+[FILE] package.json (4,878 bytes)
 [FILE] pnpm-lock.yaml (238,272 bytes)
 [FILE] pnpm-workspace.yaml (40 bytes)
-[FILE] README.md (15,308 bytes)
+[FILE] README.md (16,623 bytes)
 [FILE] renovate.json (462 bytes)
 [FILE] SECURITY.md (1,114 bytes)
 [FILE] SPEC.md (6,497 bytes)
@@ -830,5 +847,5 @@ Diretórios ignorados: node_modules, dist, coverage, cache de ferramentas e arte
 [FILE] vitest.config.ts (819 bytes)
 [FILE] vitest.setup.ts (640 bytes)
 
-RESUMO: 674 arquivos-fonte/configuração/documentação; 2,388,385,820 bytes; 3543599.1 bytes/arquivo em média.
+RESUMO: 691 arquivos-fonte/configuração/documentação; 2,388,537,024 bytes; 3456638.2 bytes/arquivo em média.
 Nota: arquivos gerados de build, instalações de dependências e navegadores não fazem parte deste mapa-fonte.

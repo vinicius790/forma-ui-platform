@@ -13,6 +13,9 @@ export default defineMain({
     resolve: {
       alias: {
         '@forma-ui/core': resolve(root, 'packages/core/src/index.ts'),
+        '@forma-ui/ai-ui': resolve(root, 'packages/ai-ui/src/index.ts'),
+        '@forma-ui/motion': resolve(root, 'packages/motion/src/index.ts'),
+        '@forma-ui/themes': resolve(root, 'packages/themes/src/index.ts'),
         '@forma-ui/commands': resolve(root, 'packages/commands/src/index.ts'),
         '@forma-ui/data-grid': resolve(root, 'packages/data-grid/src/index.ts'),
       },

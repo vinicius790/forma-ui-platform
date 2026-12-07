@@ -22,6 +22,13 @@ Este catálogo define responsabilidades e limites. Os controllers geram props/es
 | Pagination | Navegação por páginas | limite de página, anterior/próxima e estado atual | Usar links quando cada página tem URL; botões quando estado local sem navegação |
 | Toolbar | Grupo de ações relacionado | roving focus e setas com orientação/direção | Todos os controles devem ter nome acessível e grupo rotulado |
 | ToggleGroup | Alternância de opções | single/multiple, setas, home/end e roving focus | Para escolha exclusiva, avaliar RadioGroup se o significado for seleção e não estado pressionado |
+| RadialMenu | Menu orbital polar | coordenadas `(x,y)` radiais, setas horárias/anti-horárias, Escape e morph do trigger | Manter `role="menu"`/`menuitemradio` e restauração de foco ao recolher |
+| SidebarRail | Navegação lateral espacial/curva | colapsar/expandir (`⌘B`/drag), subgrupos exclusivos, dual-rail e cota de storage | Expor tooltips acessíveis quando colapsada e `aria-expanded` nos grupos |
+| SlidingNav | Indicador líquido, notch dock e menu editorial | `tablist` RTL-safe, expansão condicional de label, contador `01 / 04` e *rolling close* | Manter nome acessível mesmo quando label visual está recolhido |
+| PullCord | Interruptor multi-estágio de iluminação | ciclo `off -> warm-amber -> rose-coral` por arraste ou teclado (`Enter`/`Space`/`ArrowDown`) | Aplicar `inert`/`aria-hidden` na superfície alvo apenas quando efetivamente apagada |
+| OtpVerificationFlow | Coreografia OTP multi-estágio + Matriz LED 5×7 | auto-submit, demo toolbar (`Autofill`/`Try wrong`), estágio `2x2` merge e glifos bitmap `5×7` | Nunca registrar códigos reais em logs; anunciar transições em live-region `polite` |
+| StatefulUpload | Upload metamórfico em cápsula única | `idle -> drag-over -> dropped -> uploading -> ready -> uploaded` com `progressbar` ARIA | Expor `aria-valuenow` e mensagens claras de rejeição de tipo/tamanho |
+| SpatialShowroom | Showroom 3D por waypoints & Carrossel `Dust`/`Fold` | câmera 3D por categoria, inspetor de produto e degradação automática para `flat` em reduced-motion | Respeitar obrigatoriamente `prefers-reduced-motion` desativando partículas/dobras 3D |
 
 ## Componentes de formulário e entrada
 

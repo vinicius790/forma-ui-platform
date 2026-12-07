@@ -233,3 +233,5 @@ export class CitationController {
 export function createCitationController(sources: readonly CitationSource[], id?: string): CitationController {
   return new CitationController(sources, id);
 }
+
+export * from './orb-companion';

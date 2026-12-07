@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-21T15:08:28.731Z",
+  "generatedAt": "2026-12-07T12:21:03.022Z",
   "project": "Forma UI",
   "activeVersion": "100.0.0",
   "mergePolicy": "The ZIP tree remains active. RAR-only content is integrated/adapted; conflicting RAR files are preserved unmodified as an immutable historical snapshot and are not loaded by the workspace.",
@@ -89,8 +89,8 @@
       "zipSourceSha256": "1f7433982d20ea9668475f7c9d16e33ee51fb84a7aaa3c805b8cee1432553c23",
       "sourceRelationship": "conflict",
       "activePath": "apps/docs/package.json",
-      "activeBytes": 563,
-      "activeSha256": "609d0e85be39963dbe97ef2f4171c1745ffc4219d2f40cd6d43c099d303856af",
+      "activeBytes": 640,
+      "activeSha256": "6258aa1b91e9c2dba3ba76c7e4b39c1d3487fc7968b2a7937899b0a0fd716e2c",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -117,8 +117,8 @@
       "zipSourceSha256": "2c41632cf64bbde6ed57484f0f5154647ea8f6542448d3bc777942bad5fd9a42",
       "sourceRelationship": "conflict",
       "activePath": "apps/docs/src/keyboard-matrix.ts",
-      "activeBytes": 8913,
-      "activeSha256": "9cfc50f5e907fad532d9ddc72b40e2bc826403b70253fd7d04a5cd7982c8c443",
+      "activeBytes": 10421,
+      "activeSha256": "ceb397a8bb0720c58f7ea014a42e43909073cdf4bf70cbcd4c2876fc7a3f461a",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -131,8 +131,8 @@
       "zipSourceSha256": "b37661d0d462420d0c6f480391262bf93b137f6057154390bd3ff49bb69c296a",
       "sourceRelationship": "conflict",
       "activePath": "apps/docs/src/main.ts",
-      "activeBytes": 24451,
-      "activeSha256": "b37661d0d462420d0c6f480391262bf93b137f6057154390bd3ff49bb69c296a",
+      "activeBytes": 24933,
+      "activeSha256": "e9e2c73c271055263753a9b5191fe2c3276fb9c8a28bef1ff3ce41bc95c05f5a",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -159,8 +159,8 @@
       "zipSourceSha256": "17bb0d1947467d155d7c428f30cdfe819acd18547e4884b44492126a643491b2",
       "sourceRelationship": "conflict",
       "activePath": "apps/docs/tsconfig.json",
-      "activeBytes": 643,
-      "activeSha256": "17bb0d1947467d155d7c428f30cdfe819acd18547e4884b44492126a643491b2",
+      "activeBytes": 805,
+      "activeSha256": "858bfcf6999c8b2b7f5b65f5cd391282d2cf7184305bccc53e0f67e57691e82d",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -173,8 +173,8 @@
       "zipSourceSha256": "19d3f1879a787d844993d7ce44dbb04ca637163ff7d1eec663261bbc3064a3b2",
       "sourceRelationship": "conflict",
       "activePath": "apps/docs/vite.config.ts",
-      "activeBytes": 704,
-      "activeSha256": "19d3f1879a787d844993d7ce44dbb04ca637163ff7d1eec663261bbc3064a3b2",
+      "activeBytes": 844,
+      "activeSha256": "cecf822ae030b99fed55dbe31562c0db65be7ae0494cb361d92aef835aa81403",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -187,8 +187,8 @@
       "zipSourceSha256": "4ebce6fe7fb07f6f7c7246f9e79908f7dc3c780790371084fadde1b2ac3a19ed",
       "sourceRelationship": "conflict",
       "activePath": "ARQUITETURA_COMPLETA.txt",
-      "activeBytes": 53192,
-      "activeSha256": "dedb8f308b895358141975aaa922b7a3f34aa2feb5d2738f2e1c3e9f88b9e8be",
+      "activeBytes": 54379,
+      "activeSha256": "6ecd9afad16c99b3251544630681f9e77829fa7b8ccfce02574b19982d3f57c3",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -201,8 +201,8 @@
       "zipSourceSha256": "26a34a904903683fd802423b2db6908e07631cfab06dc4aabff7b1d145562fc0",
       "sourceRelationship": "conflict",
       "activePath": "CHANGELOG.md",
-      "activeBytes": 11314,
-      "activeSha256": "3a11b80303f75a8d7b51255321f0c45d677471a8e033c32119151fdd55ba596a",
+      "activeBytes": 13015,
+      "activeSha256": "536f41744845c4b71a15982d0785b62f87a0b9ccb673e77003778e9423c421d7",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -299,8 +299,8 @@
       "zipSourceSha256": "76fab128e0a96eb38b5717d8f726935f604090c7a3b1ad002caccdeb5fb94084",
       "sourceRelationship": "conflict",
       "activePath": "package.json",
-      "activeBytes": 4798,
-      "activeSha256": "96f078bd64bde1fe96321e59ac35c8a00e6d710d65a74967beb12ad06ac7c5c1",
+      "activeBytes": 4878,
+      "activeSha256": "f0ce049cd2efb6f7982c0b94256d6d5640ab97351986ad87a62a3f439ecc4c94",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -789,8 +789,8 @@
       "zipSourceSha256": "e132fe04dce14e3ecb6c10c29f28980e70008f86cee76ce183b0b86685179033",
       "sourceRelationship": "conflict",
       "activePath": "packages/core/src/index.ts",
-      "activeBytes": 3043,
-      "activeSha256": "22c44bab55883f6ca1f51eefba7b1e43aac96ffaa9ba967c191b7623ba1277f3",
+      "activeBytes": 3349,
+      "activeSha256": "7010203c72485ffd610efe3692574e07b56cafcb074afcc1f9ee5a68f794ff50",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -1237,8 +1237,8 @@
       "zipSourceSha256": "fcbabdbee04b6352ce69e3e24ec106f4ff022ce5d390b908a85f136bd6afbba1",
       "sourceRelationship": "conflict",
       "activePath": "packages/themes/src/index.ts",
-      "activeBytes": 5033,
-      "activeSha256": "bd5488b16675cddfe38aea98b5cd4fc64e7ea95dbf12e6259c338ae4729f89ad",
+      "activeBytes": 5342,
+      "activeSha256": "2c4e5a008b3a9e8f70b7a724dbd72438d202743ba93fc5d6e0f7da55a337cd15",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -1405,8 +1405,8 @@
       "zipSourceSha256": "fb07e6d15637339cbf5034732711b30134c120d0b62eb4332f738f779a65b0ec",
       "sourceRelationship": "conflict",
       "activePath": "packages/tokens/src/index.ts",
-      "activeBytes": 306,
-      "activeSha256": "15538bfce22261b64686e95922ed2a59f8b72a3b4da224456d290326db95106f",
+      "activeBytes": 335,
+      "activeSha256": "c0df972fa02946af5c652d746a877e4e373786af4aaf9856de15a412d05d82f6",
       "activeIntegration": "adapted-or-divergent"
     },
     {
@@ -1587,8 +1587,8 @@
       "zipSourceSha256": "37afdc6a13971b274e57dda1dbba497fb7ba2bf4e2f13a93427b909253c4b092",
       "sourceRelationship": "conflict",
       "activePath": "README.md",
-      "activeBytes": 15308,
-      "activeSha256": "5335093013ae1dba824f783050c28d9d38a4c4b571daf76985cd24874fcc2c97",
+      "activeBytes": 16623,
+      "activeSha256": "09c04d264b2ca85cfd9d9ea192f915ff54ad41ec00b85f7c61b8782298c3d358",
       "activeIntegration": "adapted-or-divergent"
     },
     {

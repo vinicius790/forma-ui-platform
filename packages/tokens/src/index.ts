@@ -10,3 +10,4 @@ export * from './modern';
 
 export * from './apca';
 export * from './color-engine';
+export * from './materials';

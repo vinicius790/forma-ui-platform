@@ -20,6 +20,13 @@ export const stateVariantMatchers: ReadonlyArray<[string, string]> = [
   ['forma-selected:', ':is([aria-selected="true"], [data-selected="true"])'],
   ['forma-invalid:', ':is([aria-invalid="true"], [data-invalid="true"])'],
   ['forma-loading:', ':is([aria-busy="true"], [data-loading="true"])'],
+  ['forma-lit:', '[data-lit="true"]'],
+  ['forma-celebrating:', '[data-celebrating="true"]'],
+  ['forma-rolling:', '[data-rolling="true"]'],
+  ['forma-notch-elevated:', '[data-notch-elevated="true"]'],
+  ['forma-dust:', '[data-carousel-mode="dust"]'],
+  ['forma-fold:', '[data-carousel-mode="fold"]'],
+  ['forma-curved:', '[data-geometry="curved-concave"]'],
 ];
 
 export function presetForma(options: FormaUnoOptions = {}): Preset {

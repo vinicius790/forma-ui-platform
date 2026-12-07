@@ -68,12 +68,15 @@ const legacyFiles = (await walk(resolve(root, snapshotRoot))).map((file) => {
   };
 }).sort((a, b) => a.relativePath.localeCompare(b.relativePath, 'en'));
 
-const activeFiles = await walk(root);
-const activeByPath = new Map(activeFiles
-  .filter((file) => !file.path.startsWith('archive-imports/') && file.path !== output)
-  .map((file) => [file.path, file]));
 for (const file of legacyFiles) {
-  const active = activeByPath.get(file.relativePath);
+  const candidatePath = resolve(root, file.relativePath);
+  let active = null;
+  try {
+    const info = await lstat(candidatePath);
+    if (info.isFile()) active = await digest(candidatePath);
+  } catch {
+    active = null;
+  }
   file.activePath = active ? file.relativePath : null;
   file.activeBytes = active?.bytes ?? null;
   file.activeSha256 = active?.sha256 ?? null;

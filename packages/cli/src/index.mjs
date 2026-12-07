@@ -12,10 +12,14 @@ const catalog = [
   'progress', 'qrcode', 'radio-group', 'rating-group', 'scroll-area', 'search-field', 'segment-group',
   'select', 'separator', 'signature-pad', 'slider', 'splitter', 'stepper', 'switch', 'tabs', 'tags-input',
   'text-field', 'toast', 'toggle-group', 'toolbar', 'tooltip', 'tour', 'tree-grid', 'audio-player', 'code-editor-gutter', 'diff-viewer', 'dock', 'rich-listbox', 'spotlight', 'timeline', 'wizard-dialog', 'tree-view',
+  'radial-menu', 'sidebar-rail', 'pull-cord', 'otp-verification', 'upload-morph', 'spatial-showroom', 'nav-indicator',
 ];
 
 const componentPascalOverrides = {
   qrcode: 'QrCode',
+  'otp-verification': 'OtpVerificationFlow',
+  'upload-morph': 'StatefulUpload',
+  'nav-indicator': 'SlidingNav',
 };
 
 const usage = `Forma UI CLI ${version}\n\nUsage:\n  forma doctor [--cwd path]\n  forma audit [--cwd path]\n  forma list\n  forma catalog\n  forma init --framework <${integrations.join('|')}> [--cwd path]\n  forma add theme [--cwd path]\n  forma add component <name> --framework <${integrations.join('|')}> [--cwd path]\n  forma tokens [--mode light|dark]\n  forma help\n`;

@@ -17,6 +17,7 @@ import { semanticColors } from '@forma-ui/tokens';
 import { auditAccessibility } from '@forma-ui/a11y-testing';
 import { renderKeyboardMatrix } from './keyboard-matrix';
 import { renderTokenVisualizer } from './token-visualizer';
+import { renderReferenceExperiencesShowcase } from './reference-showcase';
 
 const toolbar = document.querySelector<HTMLElement>('#toolbar')!;
 const app = document.querySelector<HTMLElement>('#app')!;
@@ -65,7 +66,19 @@ function buildToolbar(): void {
 
   const themeLabel = element('label', {}, 'Tema ');
   const theme = element('select', { 'aria-label': 'Tema' });
-  for (const name of ['light', 'dark', 'high-contrast'] as ThemeName[]) {
+  for (const name of [
+    'light',
+    'dark',
+    'oled-dark',
+    'high-contrast',
+    'high-contrast-light',
+    'visionos-glass',
+    'scifi-hud-dark',
+    'warm-skeuo-cafe',
+    'lumen-amber-lamp',
+    'studio-burgundy',
+    'clean-proptech-light',
+  ] as ThemeName[]) {
     theme.append(element('option', { value: name }, name));
   }
   theme.addEventListener('change', () => {
@@ -570,7 +583,9 @@ function buildPlayground(): void {
     paginationPanel,
     progressPanel,
   );
-  app.append(grid);
+  const referenceMount = element('section', { id: 'reference-experiences', 'aria-label': 'Galeria de Referências' });
+  cleanups.push(renderReferenceExperiencesShowcase(referenceMount));
+  app.append(grid, referenceMount);
 }
 
 async function runAudit(): Promise<void> {

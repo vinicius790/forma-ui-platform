@@ -6,6 +6,8 @@ export default defineConfig({
   root: resolve(root, 'apps/docs'),
   resolve: { alias: {
     '@forma-ui/core': resolve(root, 'packages/core/src/index.ts'),
+    '@forma-ui/ai-ui': resolve(root, 'packages/ai-ui/src/index.ts'),
+    '@forma-ui/motion': resolve(root, 'packages/motion/src/index.ts'),
     '@forma-ui/themes': resolve(root, 'packages/themes/src/index.ts'),
     '@forma-ui/tokens': resolve(root, 'packages/tokens/src/index.ts'),
     '@forma-ui/a11y-testing': resolve(root, 'packages/a11y-testing/src/index.ts'),

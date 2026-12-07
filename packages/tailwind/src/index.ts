@@ -57,6 +57,13 @@ export const formaStateVariants = Object.freeze({
   'forma-selected': '&[aria-selected="true"], &[data-selected="true"]',
   'forma-invalid': '&[aria-invalid="true"], &[data-invalid="true"]',
   'forma-loading': '&[aria-busy="true"], &[data-loading="true"]',
+  'forma-lit': '&[data-lit="true"]',
+  'forma-celebrating': '&[data-celebrating="true"]',
+  'forma-rolling': '&[data-rolling="true"]',
+  'forma-notch-elevated': '&[data-notch-elevated="true"]',
+  'forma-dust': '&[data-carousel-mode="dust"]',
+  'forma-fold': '&[data-carousel-mode="fold"]',
+  'forma-curved': '&[data-geometry="curved-concave"]',
 });
 
 /** Generates a complete Tailwind CSS v4 `@theme` + `@custom-variant` CSS layer using Forma UI OKLCH & semantic tokens. */

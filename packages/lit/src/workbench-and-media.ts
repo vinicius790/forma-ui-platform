@@ -1,9 +1,13 @@
 import type { ReactiveControllerHost } from 'lit';
 import {
   createAudioPlayerController, createCodeGutterController, createDiffViewerController, createDockController,
-  createMentionController, createSpatialCanvasController, createTimelineController, createWizardDialogController,
+  createMentionController, createOtpVerificationFlowController, createPullCordController, createRadialMenuController,
+  createSidebarRailController, createSlidingNavController, createSpatialCanvasController, createSpatialShowroomController,
+  createStatefulUploadController, createTimelineController, createWizardDialogController,
   type AudioPlayerOptions, type CodeGutterOptions, type DiffViewerOptions, type DockOptions,
-  type MentionOptions, type SpatialCanvasOptions, type TimelineOptions, type WizardDialogOptions,
+  type FileLike, type MentionOptions, type OtpVerificationFlowOptions, type PullCordOptions,
+  type RadialMenuOptions, type SidebarRailOptions, type SlidingNavOptions, type SpatialCanvasOptions,
+  type SpatialShowroomOptions, type StatefulUploadOptions, type TimelineOptions, type WizardDialogOptions,
 } from '@forma-ui/core';
 import { FormaCallbackBridge } from './index';
 
@@ -23,3 +27,17 @@ export const createLitCodeGutter = (host: ReactiveControllerHost, options: CodeG
   new FormaCallbackBridge(host, (notify) => createCodeGutterController({ ...options, onChange: () => { notify(); options.onChange?.(); } }));
 export const createLitWizardDialog = (host: ReactiveControllerHost, options: WizardDialogOptions) =>
   new FormaCallbackBridge(host, (notify) => createWizardDialogController({ ...options, onClose: () => { notify(); options.onClose?.(); } }));
+export const createLitRadialMenu = (host: ReactiveControllerHost, options: RadialMenuOptions) =>
+  new FormaCallbackBridge(host, (notify) => createRadialMenuController({ ...options, onOpenChange: (o) => { notify(); options.onOpenChange?.(o); } }));
+export const createLitSidebarRail = (host: ReactiveControllerHost, options: SidebarRailOptions) =>
+  new FormaCallbackBridge(host, (notify) => createSidebarRailController({ ...options, onExpandedChange: (e) => { notify(); options.onExpandedChange?.(e); } }));
+export const createLitPullCord = (host: ReactiveControllerHost, options: PullCordOptions = {}) =>
+  new FormaCallbackBridge(host, (notify) => createPullCordController({ ...options, onStopChange: (s, i) => { notify(); options.onStopChange?.(s, i); } }));
+export const createLitOtpVerificationFlow = (host: ReactiveControllerHost, options: OtpVerificationFlowOptions = {}) =>
+  new FormaCallbackBridge(host, (notify) => createOtpVerificationFlowController({ ...options, onPhaseChange: (p) => { notify(); options.onPhaseChange?.(p); } }));
+export const createLitStatefulUpload = <F extends FileLike = FileLike>(host: ReactiveControllerHost, options: StatefulUploadOptions<F> = {}) =>
+  new FormaCallbackBridge(host, (notify) => createStatefulUploadController<F>({ ...options, onStageChange: (s) => { notify(); options.onStageChange?.(s); } }));
+export const createLitSpatialShowroom = (host: ReactiveControllerHost, options: SpatialShowroomOptions) =>
+  new FormaCallbackBridge(host, (notify) => createSpatialShowroomController({ ...options, onCategoryChange: (w) => { notify(); options.onCategoryChange?.(w); } }));
+export const createLitSlidingNav = (host: ReactiveControllerHost, options: SlidingNavOptions) =>
+  new FormaCallbackBridge(host, (notify) => createSlidingNavController({ ...options, onActiveChange: (item, idx) => { notify(); options.onActiveChange?.(item, idx); } }));

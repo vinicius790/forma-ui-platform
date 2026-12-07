@@ -1,4 +1,12 @@
-export type ThemeName = 'light' | 'dark' | 'oled-dark' | 'high-contrast' | 'high-contrast-light';
+import { referenceThemes, type ReferenceThemeName } from './reference-presets';
+
+export type ThemeName =
+  | 'light'
+  | 'dark'
+  | 'oled-dark'
+  | 'high-contrast'
+  | 'high-contrast-light'
+  | ReferenceThemeName;
 
 export const themes: Record<ThemeName, Record<string, string>> = {
   light: {
@@ -56,6 +64,7 @@ export const themes: Record<ThemeName, Record<string, string>> = {
     '--forma-radius-control': '0',
     '--forma-shadow-overlay': 'none',
   },
+  ...referenceThemes,
 };
 
 export function applyTheme(name: ThemeName, target?: HTMLElement): () => void {
@@ -82,7 +91,14 @@ export function applyTheme(name: ThemeName, target?: HTMLElement): () => void {
 }
 
 export function themeCss(name: ThemeName): string {
-  const colorScheme = name === 'light' || name === 'high-contrast-light' ? 'light' : 'dark';
+  const lightThemes = new Set<ThemeName>([
+    'light',
+    'high-contrast-light',
+    'warm-skeuo-cafe',
+    'studio-burgundy',
+    'clean-proptech-light',
+  ]);
+  const colorScheme = lightThemes.has(name) ? 'light' : 'dark';
   return `:root[data-forma-theme="${name}"] {\n  color-scheme: ${colorScheme};\n${Object.entries(themes[name]).map(([key, value]) => `  ${key}: ${value};`).join('\n')}\n}`;
 }
 
@@ -124,3 +140,4 @@ export function observeSystemTheme(
 }
 
 export * from './theme-builder';
+export * from './reference-presets';

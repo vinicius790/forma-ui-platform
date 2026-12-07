@@ -2,6 +2,16 @@
 
 All notable changes to Forma UI are documented here.
 
+## Unreleased — Reference Spatial, Tactile & Choreographed Experiences Integration
+
+### Added
+
+- **`@forma-ui/core` (+7 headless controllers):** `RadialMenuController` (polar orbital actions V20), `SidebarRailController` (curved concave, dual-rail & `⌘B` spatial sidebars V10/V15), `PullCordController` (multi-stop directional illumination switch V5), `OtpVerificationFlowController` (+ pure `5x7` LED Dot-Matrix bitmap engine V11/V15/V20), `StatefulUploadController` (6-stage morphing dropzone pill V2), `SpatialShowroomController` (3D e-commerce camera waypoints + `Dust`/`Fold` carousel physics V20) and `SlidingNavController` (sliding pill, expanding active label, floating notch dock & editorial `01 / 04` menu).
+- **`@forma-ui/ai-ui`:** `AiOrbCompanionController` (persistent shared-element AI orb mascot transitioning between `center-loading`, `docked-fab` and `drawer-open`).
+- **`@forma-ui/motion`:** `computePolarOrbitPositions`, `stepVerletCordSpring`, `computeOtpQuadMergeTransforms`, `sampleCardDustParticles`, `computeCylindricalFoldTransform`, and `createRollingTextKeyframes`.
+- **`@forma-ui/tokens` & `@forma-ui/themes`:** `materialTokens`, 6 opt-in reference theme presets (`visionos-glass`, `scifi-hud-dark`, `warm-skeuo-cafe`, `lumen-amber-lamp`, `studio-burgundy`, `clean-proptech-light`), `createConcaveSidebarClipPath` and `referenceMaterialsCss`.
+- **8-Framework Adapter Parity, Bridges & Showcases:** Bindings across React, Vue, Svelte, Preact, Solid, Lit, Angular and Qwik; Tailwind/UnoCSS state variants; CLI catalog expansion; interactive laboratories in `apps/docs` and `apps/storybook`; and Node 24 runtime verification (`scripts/verify-reference-experiences.mjs`).
+
 ## 100.0.0 — Centennial Headless, Generative AI-UI & Multiplayer CRDT Platform
 
 ### Added
